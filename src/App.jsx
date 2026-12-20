@@ -11,7 +11,7 @@ import {
   ShoppingOutlined,
   BankOutlined,
   BookOutlined,
-  RocketOutlined,
+  AppstoreOutlined,
   GiftOutlined,
   BulbOutlined,
   FireOutlined,
@@ -26,7 +26,7 @@ import ItemAnalysisPage from './pages/ItemAnalysisPage';
 import InsightsPage from './pages/InsightsPage';
 import AccountingPage from './pages/AccountingPage';
 import UserDocsPage from './pages/UserDocsPage';
-import LiveMenuPage from './pages/LiveMenuPage';
+import MenuPage from './pages/MenuPage';
 import DiscountsPage from './pages/DiscountsPage';
 import LiveOrdersPage from './pages/LiveOrdersPage';
 import LoginPage from './pages/LoginPage';
@@ -68,7 +68,7 @@ const MENU_ITEMS = [
     key: 'g-menu',
     label: 'Menu & insights',
     children: [
-      item('/live-menu', 'Live Menu', <RocketOutlined />),
+      item('/menu', 'Menu', <AppstoreOutlined />),
       item('/items', 'Item Analysis', <ShoppingOutlined />),
       item('/insights', 'Insights', <BulbOutlined />),
     ],
@@ -181,7 +181,8 @@ const AppLayout = () => {
           <Routes>
             <Route path="/" element={<DashboardPage />} />
             <Route path="/live" element={<LiveOrdersPage />} />
-            <Route path="/live-menu" element={<LiveMenuPage />} />
+            <Route path="/menu" element={<MenuPage />} />
+            <Route path="/live-menu" element={<Navigate to="/menu" replace />} />
             <Route path="/transactions" element={<TransactionsPage />} />
             <Route path="/items" element={<ItemAnalysisPage />} />
             <Route path="/insights" element={<InsightsPage />} />
