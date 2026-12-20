@@ -107,14 +107,15 @@ const UserDocsPage = () => {
             key="5"
           >
             <Paragraph>
-              The <strong>Config</strong> section controls your kiosk and menu settings.
+              The <strong>Menu</strong> page manages what each store&apos;s kiosk sells. <strong>Config</strong> holds the kiosk settings.
             </Paragraph>
             <List
               size="small"
               dataSource={[
-                'Toggle availability (In Stock / Out of Stock) for specific items in real-time.',
-                'Changes reflect instantly on the kiosk screens.',
-                'Refresh your PetPooja menu catalog manually.'
+                'Turn items, or a whole category, on or off for the selected store. Changes reach the kiosk straight away.',
+                'Add items, or change names, prices, sizes, taxes and add-ons. A change applies to every store with the item, unless you choose this store only.',
+                'Rename and reorder categories from the Categories button.',
+                'A store whose kiosk still shows the Petpooja menu can be switched to the in-house menu from the top of the Menu page, and back.'
               ]}
               renderItem={(item) => <List.Item><Text>{item}</Text></List.Item>}
             />
